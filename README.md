@@ -9,7 +9,6 @@ An experimental port of the RWND launcher's account and download features to Xbo
 ## Disclaimers
 
 - **Not affiliated.** This project is not affiliated with, endorsed by or connected to RWND, Ubisoft, Valve or Microsoft. Rainbow Six Siege is a trademark of Ubisoft. Steam is a trademark of Valve. Xbox is a trademark of Microsoft. RWND is the name of the original launcher's project. All names are used only to say what this works with.
-- **Untested.** The Xbox app has not been compiled or run on a console yet. Expect it to break.
 - **Use at your own risk.** It signs in to your RWND and Steam accounts and downloads about 64 GB. No one is responsible for lost data, storage use, account problems or bans that come from using it. Using third-party software with an online game may break that game's or service's terms.
 - **You need your own copy.** Steam only allows the download for an account that owns Rainbow Six Siege. This project doesn't provide game files.
 - **Dev Mode only.** It runs on an Xbox in Developer Mode, not on a retail console, and isn't on the Microsoft Store.
