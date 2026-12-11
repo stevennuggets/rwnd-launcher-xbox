@@ -1,7 +1,7 @@
-# RWND for Xbox Dev Mode
+# RWND for Xbox Dev Mode (unofficial)
 
-A UWP (.NET 9) port of the launcher's account and download features, packaged as an `.msix` for Xbox Dev Mode.
-It has no launcher design and no in-game features.
+An unofficial, community-made UWP (.NET 9) port of the launcher's account and download features, packaged as an `.msix` for Xbox Dev Mode. It is not made or supported by RWND; see the disclaimers in the [main README](../README.md).
+It has no in-game features yet.
 
 | Desktop launcher | Xbox port |
 |---|---|
