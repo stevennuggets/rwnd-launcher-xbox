@@ -1,4 +1,4 @@
-# RWND Launcher for Xbox (unofficial)
+# RWND for XBOX (unofficial)
 
 > [!WARNING]
 > **This is an unofficial, community-made project.** It is not made, endorsed, supported or reviewed by RWND.

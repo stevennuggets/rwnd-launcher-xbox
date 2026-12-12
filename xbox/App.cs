@@ -63,7 +63,7 @@ public sealed class App : Application
         codePanel.Children.Add(submitButton);
 
         var page = new StackPanel { Spacing = 12, Padding = new Thickness(48, 27, 48, 27) };
-        page.Children.Add(new TextBlock { Text = "RWND", FontSize = 40 });
+        page.Children.Add(new TextBlock { Text = "RWND for XBOX", FontSize = 40 });
         page.Children.Add(Heading("RWND account"));
         page.Children.Add(accountText);
         page.Children.Add(Row(discordButton, steamSignInButton, signOutButton));

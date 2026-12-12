@@ -1,4 +1,4 @@
-# RWND for Xbox Dev Mode (unofficial)
+# RWND for XBOX (unofficial)
 
 An unofficial, community-made UWP (.NET 9) port of the launcher's account and download features, packaged as an `.msix` for Xbox Dev Mode. It is not made or supported by RWND; see the disclaimers in the [main README](../README.md).
 It has no in-game features yet.
@@ -15,7 +15,7 @@ It has no in-game features yet.
 1. Install Visual Studio 2022 17.12 or later with the **Windows application development** workload and the **Universal Windows Platform tools** option, plus Windows SDK 10.0.26100.
 2. Make a signing certificate. Its subject must match `Publisher` in `Package.appxmanifest`:
    ```powershell
-   $c = New-SelfSignedCertificate -Type Custom -Subject "CN=RWND" -KeyUsage DigitalSignature `
+   $c = New-SelfSignedCertificate -Type Custom -Subject "CN=stevennuggets" -KeyUsage DigitalSignature `
         -CertStoreLocation Cert:\CurrentUser\My -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3","2.5.29.19={text}")
    Export-PfxCertificate -Cert $c -FilePath RwndXbox.pfx -Password (Read-Host -AsSecureString)
    ```

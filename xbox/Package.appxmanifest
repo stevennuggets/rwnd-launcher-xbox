@@ -6,12 +6,12 @@
   IgnorableNamespaces="uap mp">
 
   <!-- Publisher must match the certificate you sign with (see README). -->
-  <Identity Name="RWND.XboxLauncher" Publisher="CN=RWND" Version="1.2.107.0" />
+  <Identity Name="stevennuggets.RWNDforXBOX" Publisher="CN=stevennuggets" Version="1.2.107.0" />
   <mp:PhoneIdentity PhoneProductId="5c3b0a8e-6f1d-4a57-9d8e-2b7f4c1e9a30" PhonePublisherId="00000000-0000-0000-0000-000000000000" />
 
   <Properties>
-    <DisplayName>RWND</DisplayName>
-    <PublisherDisplayName>RWND</PublisherDisplayName>
+    <DisplayName>RWND for XBOX</DisplayName>
+    <PublisherDisplayName>stevennuggets</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 
@@ -25,10 +25,10 @@
 
   <Applications>
     <Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="RwndXbox.App">
-      <uap:VisualElements DisplayName="RWND" Description="RWND launcher for Xbox Dev Mode"
-        BackgroundColor="#0E1013" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png">
+      <uap:VisualElements DisplayName="RWND for XBOX" Description="Unofficial RWND launcher for Xbox Dev Mode"
+        BackgroundColor="#FFFFFF" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png">
         <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" />
-        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#0E1013" />
+        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#FFFFFF" />
       </uap:VisualElements>
     </Application>
   </Applications>

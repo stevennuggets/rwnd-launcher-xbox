@@ -84,7 +84,7 @@ public sealed class SteamGame : IAuthenticator
             var details = new AuthSessionDetails
             {
                 Username = user, Password = password, IsPersistentSession = remember, Authenticator = this,
-                DeviceFriendlyName = "RWND Xbox",
+                DeviceFriendlyName = "RWND for XBOX",
             };
             AuthPollResult result;
             try
